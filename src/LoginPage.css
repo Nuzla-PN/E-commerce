@@ -1,0 +1,51 @@
+#maindiv{
+  width: 100vw;
+  height: 800px;
+  background-image: url('images/business3.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#containerdiv{
+  width:100%;
+  height:auto;
+  padding:50px !important;
+  text-align: center;
+
+}
+.form{
+
+  width:50%;
+  height:auto;
+  background-color:white;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  justify-content: center;
+}
+.red_placeholder::placeholder{
+  color: red;
+}
+
+#login_btn{
+    background: linear-gradient(90deg, #0044ff, #7272e0, #519096);
+    transition: 0.3s;
+    border: none;
+    border-radius: 10px;
+    color: wheat;
+    width: 60%;
+    height: 50px;
+    margin: 0 auto; 
+    cursor: pointer;
+}
+#name, #pass{
+  width: 80%;
+  height: 50px;
+  padding:10px;
+  margin: 20px auto; 
+  color:rgb(68, 65, 65);
+  font-family:Arial Unicode MS;
+  border-radius: 5px;
+  margin-top: 20px;
+  border-style:solid;
+  border-color: rgb(223, 215, 215);
+}
